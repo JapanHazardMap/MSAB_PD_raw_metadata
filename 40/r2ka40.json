@@ -1,0 +1,61 @@
+{
+  "identity": {
+    "sha512": "7613f810749aaa1e92108354312b3e52b4f535d7a7854c8add46ecd5c5fa8070a18665a12ce8b4956f4396ddd19da987611b696ec0ccfae8be75fcd6c053ffaf",
+    "jsSafeName": "r2ka40.shp",
+    "originalGisFileName": "r2ka40.shp"
+  },
+  "originalGisFileName": "r2ka40.shp",
+  "zip": {
+    "zipName": "A002005212020_40_SHP.zip",
+    "zipBaseName": "A002005212020_40_SHP",
+    "zipInformation": {
+      "generatedAtJST": "2026-12-08_19:43:24",
+      "path": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\src\\MSAB_PD\\originalZips\\A002005212020_40_SHP.zip",
+      "baseName": "A002005212020_40_SHP",
+      "jsSafeName": "A002005212020_40_SHP",
+      "crc32": 1212577102,
+      "entryIdentity": "sha512",
+      "entriesSummary": {
+        "totalFiles": 4,
+        "largestEntry": {
+          "name": "r2ka40.shp",
+          "mb": 15.235977172851562,
+          "sizeBytes": 15976080
+        },
+        "over100MB": false,
+        "over500MB": false,
+        "over1GB": false,
+        "largeEntries": [],
+        "encoding": {
+          "result": "simple",
+          "type": [
+            "ASCII"
+          ]
+        },
+        "zipHash_full": "70a738d060b8ddb8b68e94cf9fd51cec0107254e52d874b36b10dc96ed8032a0cfe31511675fb810046eb7744ecc1c2438a2547f3c0ec64527961f1f8381adc7"
+      }
+    }
+  },
+  "source": {
+    "fileName": "r2ka40.shp",
+    "sha512": "7613f810749aaa1e92108354312b3e52b4f535d7a7854c8add46ecd5c5fa8070a18665a12ce8b4956f4396ddd19da987611b696ec0ccfae8be75fcd6c053ffaf",
+    "normalizedPath": "r2ka40.shp",
+    "parseResults": null
+  },
+  "generatedAt": "2026-12-08_23:46:43",
+  "examiner": {
+    "generatedAtJST": "2026-12-08_23:46:43",
+    "file": "shp\\r2ka40.shp",
+    "sha512": "7613f810749aaa1e92108354312b3e52b4f535d7a7854c8add46ecd5c5fa8070a18665a12ce8b4956f4396ddd19da987611b696ec0ccfae8be75fcd6c053ffaf",
+    "ext": ".shp",
+    "sizeBytes": 15976080,
+    "over100Mb": false,
+    "crc32": 3985138553,
+    "sha256": "e6cb92071daf46b4889fbe442fba093a93108d8546bdb0471e610b529d4b1f11",
+    "encoding": null,
+    "contentErrors": [],
+    "geometricErrors": []
+  },
+  "validator": null,
+  "products": []
+}

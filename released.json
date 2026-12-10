@@ -1,0 +1,381 @@
+{
+  "updatedAt": "2026-12-09T11:27:14.124+09:00",
+  "releases": {
+    "r2ka01.json": {
+      "fileName": "r2ka01.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref01-p1/r2ka01.json",
+      "tag": "v2026-pref01-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:13.732+09:00"
+    },
+    "r2ka02.json": {
+      "fileName": "r2ka02.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref02-p1/r2ka02.json",
+      "tag": "v2026-pref02-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:18.616+09:00"
+    },
+    "r2ka03.json": {
+      "fileName": "r2ka03.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref03-p1/r2ka03.json",
+      "tag": "v2026-pref03-p1",
+      "bytes": 2135,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:23.410+09:00"
+    },
+    "r2ka04.json": {
+      "fileName": "r2ka04.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref04-p1/r2ka04.json",
+      "tag": "v2026-pref04-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:28.229+09:00"
+    },
+    "r2ka05.json": {
+      "fileName": "r2ka05.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref05-p1/r2ka05.json",
+      "tag": "v2026-pref05-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:33.337+09:00"
+    },
+    "r2ka06.json": {
+      "fileName": "r2ka06.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref06-p1/r2ka06.json",
+      "tag": "v2026-pref06-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:38.405+09:00"
+    },
+    "r2ka07.json": {
+      "fileName": "r2ka07.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref07-p1/r2ka07.json",
+      "tag": "v2026-pref07-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:43.319+09:00"
+    },
+    "r2ka08.json": {
+      "fileName": "r2ka08.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref08-p1/r2ka08.json",
+      "tag": "v2026-pref08-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:48.436+09:00"
+    },
+    "r2ka09.json": {
+      "fileName": "r2ka09.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref09-p1/r2ka09.json",
+      "tag": "v2026-pref09-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:53.389+09:00"
+    },
+    "r2ka10.json": {
+      "fileName": "r2ka10.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref10-p1/r2ka10.json",
+      "tag": "v2026-pref10-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:23:58.193+09:00"
+    },
+    "r2ka11.json": {
+      "fileName": "r2ka11.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref11-p1/r2ka11.json",
+      "tag": "v2026-pref11-p1",
+      "bytes": 2131,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:03.457+09:00"
+    },
+    "r2ka12.json": {
+      "fileName": "r2ka12.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref12-p1/r2ka12.json",
+      "tag": "v2026-pref12-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:08.855+09:00"
+    },
+    "r2ka13.json": {
+      "fileName": "r2ka13.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref13-p1/r2ka13.json",
+      "tag": "v2026-pref13-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:13.863+09:00"
+    },
+    "r2ka14.json": {
+      "fileName": "r2ka14.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref14-p1/r2ka14.json",
+      "tag": "v2026-pref14-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:18.872+09:00"
+    },
+    "r2ka15.json": {
+      "fileName": "r2ka15.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref15-p1/r2ka15.json",
+      "tag": "v2026-pref15-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:23.765+09:00"
+    },
+    "r2ka16.json": {
+      "fileName": "r2ka16.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref16-p1/r2ka16.json",
+      "tag": "v2026-pref16-p1",
+      "bytes": 2131,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:29.127+09:00"
+    },
+    "r2ka17.json": {
+      "fileName": "r2ka17.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref17-p1/r2ka17.json",
+      "tag": "v2026-pref17-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:33.953+09:00"
+    },
+    "r2ka18.json": {
+      "fileName": "r2ka18.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref18-p1/r2ka18.json",
+      "tag": "v2026-pref18-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:40.936+09:00"
+    },
+    "r2ka19.json": {
+      "fileName": "r2ka19.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref19-p1/r2ka19.json",
+      "tag": "v2026-pref19-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:45.789+09:00"
+    },
+    "r2ka20.json": {
+      "fileName": "r2ka20.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref20-p1/r2ka20.json",
+      "tag": "v2026-pref20-p1",
+      "bytes": 2135,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:50.973+09:00"
+    },
+    "r2ka21.json": {
+      "fileName": "r2ka21.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref21-p1/r2ka21.json",
+      "tag": "v2026-pref21-p1",
+      "bytes": 2135,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:24:56.175+09:00"
+    },
+    "r2ka22.json": {
+      "fileName": "r2ka22.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref22-p1/r2ka22.json",
+      "tag": "v2026-pref22-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:01.032+09:00"
+    },
+    "r2ka23.json": {
+      "fileName": "r2ka23.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref23-p1/r2ka23.json",
+      "tag": "v2026-pref23-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:08.878+09:00"
+    },
+    "r2ka24.json": {
+      "fileName": "r2ka24.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref24-p1/r2ka24.json",
+      "tag": "v2026-pref24-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:13.885+09:00"
+    },
+    "r2ka25.json": {
+      "fileName": "r2ka25.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref25-p1/r2ka25.json",
+      "tag": "v2026-pref25-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:18.937+09:00"
+    },
+    "r2ka26.json": {
+      "fileName": "r2ka26.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref26-p1/r2ka26.json",
+      "tag": "v2026-pref26-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:23.939+09:00"
+    },
+    "r2ka27.json": {
+      "fileName": "r2ka27.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref27-p1/r2ka27.json",
+      "tag": "v2026-pref27-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:28.893+09:00"
+    },
+    "r2ka28.json": {
+      "fileName": "r2ka28.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref28-p1/r2ka28.json",
+      "tag": "v2026-pref28-p1",
+      "bytes": 2135,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:33.827+09:00"
+    },
+    "r2ka29.json": {
+      "fileName": "r2ka29.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref29-p1/r2ka29.json",
+      "tag": "v2026-pref29-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:38.781+09:00"
+    },
+    "r2ka30.json": {
+      "fileName": "r2ka30.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref30-p1/r2ka30.json",
+      "tag": "v2026-pref30-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:43.762+09:00"
+    },
+    "r2ka31.json": {
+      "fileName": "r2ka31.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref31-p1/r2ka31.json",
+      "tag": "v2026-pref31-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:48.839+09:00"
+    },
+    "r2ka32.json": {
+      "fileName": "r2ka32.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref32-p1/r2ka32.json",
+      "tag": "v2026-pref32-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:53.894+09:00"
+    },
+    "r2ka33.json": {
+      "fileName": "r2ka33.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref33-p1/r2ka33.json",
+      "tag": "v2026-pref33-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:25:58.779+09:00"
+    },
+    "r2ka34.json": {
+      "fileName": "r2ka34.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref34-p1/r2ka34.json",
+      "tag": "v2026-pref34-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:05.527+09:00"
+    },
+    "r2ka35.json": {
+      "fileName": "r2ka35.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref35-p1/r2ka35.json",
+      "tag": "v2026-pref35-p1",
+      "bytes": 2135,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:10.638+09:00"
+    },
+    "r2ka36.json": {
+      "fileName": "r2ka36.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref36-p1/r2ka36.json",
+      "tag": "v2026-pref36-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:15.931+09:00"
+    },
+    "r2ka37.json": {
+      "fileName": "r2ka37.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref37-p1/r2ka37.json",
+      "tag": "v2026-pref37-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:20.927+09:00"
+    },
+    "r2ka38.json": {
+      "fileName": "r2ka38.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref38-p1/r2ka38.json",
+      "tag": "v2026-pref38-p1",
+      "bytes": 2135,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:25.784+09:00"
+    },
+    "r2ka39.json": {
+      "fileName": "r2ka39.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref39-p1/r2ka39.json",
+      "tag": "v2026-pref39-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:30.605+09:00"
+    },
+    "r2ka40.json": {
+      "fileName": "r2ka40.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref40-p1/r2ka40.json",
+      "tag": "v2026-pref40-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:36.201+09:00"
+    },
+    "r2ka41.json": {
+      "fileName": "r2ka41.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref41-p1/r2ka41.json",
+      "tag": "v2026-pref41-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:41.303+09:00"
+    },
+    "r2ka42.json": {
+      "fileName": "r2ka42.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref42-p1/r2ka42.json",
+      "tag": "v2026-pref42-p1",
+      "bytes": 2134,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:47.043+09:00"
+    },
+    "r2ka43.json": {
+      "fileName": "r2ka43.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref43-p1/r2ka43.json",
+      "tag": "v2026-pref43-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:51.980+09:00"
+    },
+    "r2ka44.json": {
+      "fileName": "r2ka44.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref44-p1/r2ka44.json",
+      "tag": "v2026-pref44-p1",
+      "bytes": 2132,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:26:56.935+09:00"
+    },
+    "r2ka45.json": {
+      "fileName": "r2ka45.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref45-p1/r2ka45.json",
+      "tag": "v2026-pref45-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:27:03.892+09:00"
+    },
+    "r2ka46.json": {
+      "fileName": "r2ka46.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref46-p1/r2ka46.json",
+      "tag": "v2026-pref46-p1",
+      "bytes": 2136,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:27:08.818+09:00"
+    },
+    "r2ka47.json": {
+      "fileName": "r2ka47.json",
+      "url": "https://github.com/JapanHazardMap/MSAB_PD_raw_metadata/releases/download/v2026-pref47-p1/r2ka47.json",
+      "tag": "v2026-pref47-p1",
+      "bytes": 2133,
+      "sizeGiB": 0,
+      "uploadedAt": "2026-12-09T11:27:14.125+09:00"
+    }
+  }
+}
